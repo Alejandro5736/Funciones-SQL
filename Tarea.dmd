@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Tarea" id="3AB0D3E3-5911-2701-0F5F-2CB0A25C8EBE" version="3.5">
+<createdBy>aleja</createdBy>
+<createdTime>2025-11-01 00:25:11 UTC</createdTime>
+<ownerDesignName>Tarea</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>3AB0D3E3-5911-2701-0F5F-2CB0A25C8EBE</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="3A9D91B6-EE28-FF41-DC4C-14EC0E21E6E5">
+<designStoragePath>C:\PRY2205_ACTIVIDAD_S2 (No compartida)</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>
